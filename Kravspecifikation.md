@@ -53,3 +53,20 @@ Dessa krav är indelade i ett antal steg efter prioritet. Exempelvis är kraven 
 |3.12|Varningar för om köket har mycket bokningar i samband med att en ny bokning görs.|Funktionellt|Ej implementerat|
 |3.13|Det ska vara möjligt att boka mat i samband med en konferens.|Funktionellt|Implementerat|
 |3.14|Systemet ska ha en sökfunktion för lediga lokaler, datum, antal rum, projektor och annan utrustning. (Behövs det? Eventuellt kolla hur någonting varit bokat ur ett historiskt perspektiv)|Funktionellt|Ej implementerat|
+
+## Steg 4
+
+|Id |Beskrivning                                                                           |Typ         |Status       |
+|---|--------------------------------------------------------------------------------------|------------|-------------|
+|4.1|Antal besökare ska kunna fyllas i på en gudstjänst, om detta inte gjorts i tid så får man en påminnelse mail om det.|Funktionellt|Ej implementerat|
+|4.2|På startsidan till systemet ska information synas som berör en personligen. Ens personliga schema.|Funktionellt|Ej implementerat|
+|4.3|Räkna ut besöksstatistik för olika typer av förrättningar. Olika typer av gudstjänster måste stå i bokningssystemet från början.|Funktionellt|Ej implementerat|
+|4.4|Information om bokningar ska synas på en TV som finns i lobbyn för konferensverksamheten.|Funktionellt|Ej implementerat|
+|4.5|Präster ska kunna byta förrättningar eller (helg)jourtider enkelt i systemet.|Funktionellt|Ej implementerat|
+|4.6|Olika förutbestämda valbara matmenyer ska kunna ”inaktiveras” i olika perioder.|Funktionellt|Ej implementerat|
+|4.7|Vid Matbokningar går automatiskt e-post underrättelse till köket.|Funktionellt|Ej implementerat|
+|4.8|Beroende på vilka typer av bokningar det gäller så är e-post underrättelse bockrutor för olika grupper med människor förbockade.|Funktionellt|Ej implementerat|
+|4.9|Systemet ska varna om det är risk att för många som ska äta dagens lunch samtidigt genom att analysera information om totalt antal bokade personervid en tidpunkt.|Funktionellt|Ej implementerat|
+|4.10|Bekräftelse e-post skickas till kontaktpersonen, som ska ha information om pris, lokal och övrig relevant information.|Funktionellt|Ej implementerat|
+|4.11|Vigsel-, dop- och begravningssamtal ska kunna bokas för präster i systemet.|Funktionellt|Ej implementerat|
+|4.12|Det ska i systemet gå att se vem som har morgonbön.|Funktionellt|Ej implementerat|
