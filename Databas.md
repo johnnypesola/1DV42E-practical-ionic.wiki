@@ -278,8 +278,11 @@ Nedan är en bild över databasen som är en MS SQL Server 2014 databas. De röd
 |RoleUpdate|Uppdatera användarroll|
 |UserCreate|Skapa användare|
 |UserDelete|Radera användare|
-|||
-
+|UserList|Lista användare|
+|UserUpdate|Uppdatera användare|
+|UserRoleCreate|Koppla användare till roll|
+|UserRoleDelete|Radera koppling emellan användare och roll|
+|UerRoleList|Lista användares kopplingar till roller|
 
 # Scalar functions
 
@@ -290,10 +293,12 @@ Nedan är en bild över databasen som är en MS SQL Server 2014 databas. De röd
 |GetBookingStartTime|Hämta ett bokningstillfälles starttid genom att hämta underliggande lokalboknings starttid|
 |GetLocationBookingPrice|Räkna ut lokalbokningspris i "calculated columns"|
 |GetResourceBookingPrice|Räkna ut resursbokningspris i "calculated columns"|
+|IsBookingEmpty|Ta reda på om bokningstillfälle har några måltidsbokningar, resursbokningar eller lokalbokningar i sig|
 |IsEnoughResources|Få reda på om det finns tillräcklig många resurser kvar vid resursbokning|
 |IsLocationAlreadyBooked|Få reda på om lokalen redan är bokad vid ett visst tillfälle|
 |IsPastFurnituringMaxPeople|Få reda på om antal personer är över tillåtet antal för möbleringen|
 |IsPastLocationMaxPeople|Få reda på om antal personer är över tillåtet antal för lokalen|
+|IsResourceAlreadyBooked|Få reda på om resursen redan är uppbokad under ett visst tillfälle|
 |IsValidEmail|Validera angiven e-postadress i SPOC:ar och constraints|
 
 # Check Constraints
