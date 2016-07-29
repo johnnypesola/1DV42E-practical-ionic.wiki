@@ -206,6 +206,18 @@ Nedan är en bild över databasen som är en MS SQL Server 2014 databas. De röd
 |BookingsForPeriod|Hämta bokningstillfällen för en period|
 |BookingTypeCreate|Skapa bokningstyp|
 |BookingTypeDelete|Radera bokningstyp|
+|BookingTypeHasLocationCreate|Skapa lokal för bokningstyp|
+|BookingTypeHasLocationDelete|Radera lokal för bokningstyp|
+|BookingTypeHasLocationList|Lista lokaler för bokningstyp|
+|BookingTypeHasLocationUpdate|Uppdatera lokal för bokningstyp|
+|BookingTypeHasMealCreate|Skapa måltid för bokningstyp|
+|BookingTypeHasMealDelete|Radera måltid för bokningstyp|
+|BookingTypeHasMealList|Lista måltider för bokningstyp|
+|BookingTypeHasMealUpdate|Uppdatera måltid för bokningstyp|
+|BookingTypeHasResourceCreate|Skapa resurs för bokningstyp|
+|BookingTypeHasResourceDelete|Radera resurs för bokningstyp|
+|BookingTypeHasResourceList|Lista resurs för bokningstyp|
+|BookingTypeHasResourceUpdate|Uppdatera resurs för bokningstyp|
 |BookingTypeList|Lista bokningstyper|
 |BookingTypeListSimple|Lista bokningstyper (enkel info)|
 |BookingTypeUpdate|Uppdatera bokningstyp|
@@ -234,11 +246,40 @@ Nedan är en bild över databasen som är en MS SQL Server 2014 databas. De röd
 |LocationFurnituringDelete|Radera lokalmöblering|
 |LocationFurnituringList|Lista lokalmöbleringar|
 |LocationFurnituringUpdate|Uppdatera lokalmöbleringar|
+|MealBookingCreate|Skapa måltidsbokning|
+|MealBookingDelete|Radera måltidsbokning|
+|MealBookingList|Lista måltidsbokningar|
+|MealBookingUpdate|Uppdatera måltidsbokning|
+|MealCreate|Skapa måltid|
+|MealDelete|Radera måltid|
+|MealList|Lista måltider|
+|MealUpdate|Uppdatera måltid|
+|MealHasPropertyCreate|Skapa måltidsegenskaps-koppling|
+|MealHasPropertyDelete|Radera måltidsegenskaps-koppling|
+|MealHasPropertyList|Lista måltidsegenskaps-kopplingar|
+|MealPropertyCreate|Skapa måltidsegenskap|
+|MealPropertyDelete|Radera måltidsegenskap|
+|MealPropertyList|Lista måltidsegenskaper|
+|MealPropertyUpdate|Uppdatera måltidsegenskap|
+|ResourceBookingCreate|Skapa resursbokning|
+|ResourceBookingDelete|Radera resursbokning|
+|ResourceBookingList|Lista resursbokningar|
+|ResourceBookingsForPeriod|Visa resursbokningar för period|
+|ResourceBookingUpdate|Uppdatera resursbokning|
 |ResourceCreate|Skapa resurs|
 |ResourceDelete|Radera resurs|
 |ResourceList|Lista resurser|
 |ResourceListSimple|Lista resurser (enkel info)|
 |ResourceUpdate|Uppdatera resurs|
+|ResourcesFreeForPeriod|Lista lediga resurser för period|
+|RoleCreate|Skapa användarroll|
+|RoleDelete|Radera användarroll|
+|RoleList|Lista användarroller|
+|RoleUpdate|Uppdatera användarroll|
+|UserCreate|Skapa användare|
+|UserDelete|Radera användare|
+|||
+
 
 # Scalar functions
 
